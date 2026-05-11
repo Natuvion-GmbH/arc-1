@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.6](https://github.com/marianfoo/arc-1/compare/v0.9.5...v0.9.6) (2026-05-11)
+
+
+### Features
+
+* ARC-1-native pre-write hint for canonical %admin draft include ([#271](https://github.com/marianfoo/arc-1/issues/271)) ([21ac60b](https://github.com/marianfoo/arc-1/commit/21ac60b8fb7cc455e5c93ce301573c535fe85e39))
+
 ## [0.9.5](https://github.com/marianfoo/arc-1/compare/v0.9.4...v0.9.5) (2026-05-11)
 
 
