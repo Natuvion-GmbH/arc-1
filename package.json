@@ -77,7 +77,7 @@
   },
   "dependencies": {
     "@abaplint/core": "^2.115.27",
-    "@modelcontextprotocol/sdk": "^1.28.0",
+    "@modelcontextprotocol/sdk": "^1.30.0",
     "@sap-cloud-sdk/connectivity": "^4.5.1",
     "@sap/xsenv": "^6.1.0",
     "@sap/xssec": "^4.13.0",
